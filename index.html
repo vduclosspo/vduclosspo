@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VDUCLOSSPO Sports & Athletics - premium sportswear, footwear, fitness equipment, and accessories." />
+  <title>VDUCLOSSPO | Sports & Athletics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="topbar">Free demo shipping on orders over $120 • Performance collections • New arrivals this season</div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">
+        <img src="assets/images/logo.svg" alt="VDUCLOSSPO logo" />
+        <span>VDUCLOSSPO</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#collections">Collections</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-btn" id="cartToggle">
+        <span>Cart</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Sports • Performance • Lifestyle</span>
+          <h1>Elevate your game with <span>modern athletic energy.</span></h1>
+          <p>
+            VDUCLOSSPO brings together premium activewear, athletic footwear, training essentials,
+            and sports accessories in a clean, elegant shopping experience designed for performance-focused lifestyles.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Products</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+          <div class="hero-points">
+            <div><strong>8+</strong><span>Featured Products</span></div>
+            <div><strong>4.9/5</strong><span>Demo Reviews</span></div>
+            <div><strong>100%</strong><span>Responsive Layout</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero.svg" alt="Athletic scene for VDUCLOSSPO" />
+        </div>
+      </div>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Signature Categories</span>
+          <h2>Curated collections for athletes, fitness lovers, and active lifestyles.</h2>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card featured">
+            <h3>Performance Footwear</h3>
+            <p>Running shoes and training sneakers built for comfort, traction, support, and movement.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Sportswear</h3>
+            <p>Modern apparel designed for training, recovery, and everyday active comfort.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Fitness Equipment</h3>
+            <p>Strength and conditioning essentials for home, gym, or studio use.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Accessories</h3>
+            <p>Bags, bottles, mats, and gear to complete a practical sports lifestyle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-header with-filters">
+          <div>
+            <span class="eyebrow">Store Showcase</span>
+            <h2>Featured products from the VDUCLOSSPO collection.</h2>
+          </div>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="footwear">Footwear</button>
+            <button class="filter-btn" data-filter="apparel">Apparel</button>
+            <button class="filter-btn" data-filter="fitness">Fitness</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="footwear">
+            <img src="assets/images/product-runner.svg" alt="SprintFlow Runner" />
+            <div class="product-content">
+              <span class="tag">Footwear</span>
+              <h3>SprintFlow Runner</h3>
+              <p>Lightweight running shoes with responsive cushioning for daily miles and high energy sessions.</p>
+              <div class="product-meta"><strong>$132</strong><span>Lightweight</span></div>
+              <button class="btn btn-small add-to-cart" data-name="SprintFlow Runner" data-price="132">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="apparel">
+            <img src="assets/images/product-track.svg" alt="Pulse Active Set" />
+            <div class="product-content">
+              <span class="tag">Apparel</span>
+              <h3>Pulse Active Set</h3>
+              <p>Breathable track set with a clean athletic silhouette for training and everyday wear.</p>
+              <div class="product-meta"><strong>$96</strong><span>2-Piece Set</span></div>
+              <button class="btn btn-small add-to-cart" data-name="Pulse Active Set" data-price="96">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="fitness">
+            <img src="assets/images/product-dumbbell.svg" alt="CoreLift Pro Kit" />
+            <div class="product-content">
+              <span class="tag">Fitness</span>
+              <h3>CoreLift Pro Kit</h3>
+              <p>Adjustable dumbbell set for efficient strength training, conditioning, and home workouts.</p>
+              <div class="product-meta"><strong>$184</strong><span>Adjustable</span></div>
+              <button class="btn btn-small add-to-cart" data-name="CoreLift Pro Kit" data-price="184">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <img src="assets/images/product-bag.svg" alt="Motion Sport Bag" />
+            <div class="product-content">
+              <span class="tag">Accessories</span>
+              <h3>Motion Sport Bag</h3>
+              <p>Durable gym carry bag with dedicated storage zones for training and travel essentials.</p>
+              <div class="product-meta"><strong>$72</strong><span>Water-resistant</span></div>
+              <button class="btn btn-small add-to-cart" data-name="Motion Sport Bag" data-price="72">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="footwear">
+            <img src="assets/images/product-court.svg" alt="Velocity Court X" />
+            <div class="product-content">
+              <span class="tag">Footwear</span>
+              <h3>Velocity Court X</h3>
+              <p>Cross-training footwear built for quick transitions, control, and everyday support.</p>
+              <div class="product-meta"><strong>$118</strong><span>Cross Training</span></div>
+              <button class="btn btn-small add-to-cart" data-name="Velocity Court X" data-price="118">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="apparel">
+            <img src="assets/images/product-hoodie.svg" alt="Summit Flex Hoodie" />
+            <div class="product-content">
+              <span class="tag">Apparel</span>
+              <h3>Summit Flex Hoodie</h3>
+              <p>Soft performance hoodie designed for warm-ups, recovery, and athletic everyday style.</p>
+              <div class="product-meta"><strong>$78</strong><span>All Season</span></div>
+              <button class="btn btn-small add-to-cart" data-name="Summit Flex Hoodie" data-price="78">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="fitness">
+            <img src="assets/images/product-mat.svg" alt="Flow Training Mat" />
+            <div class="product-content">
+              <span class="tag">Fitness</span>
+              <h3>Flow Training Mat</h3>
+              <p>Comfortable and durable training mat for stretching, mobility, and recovery routines.</p>
+              <div class="product-meta"><strong>$44</strong><span>Non-slip</span></div>
+              <button class="btn btn-small add-to-cart" data-name="Flow Training Mat" data-price="44">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <img src="assets/images/product-bottle.svg" alt="HydroSport Flask" />
+            <div class="product-content">
+              <span class="tag">Accessories</span>
+              <h3>HydroSport Flask</h3>
+              <p>Insulated hydration bottle crafted for workouts, travel, and active routines on the go.</p>
+              <div class="product-meta"><strong>$28</strong><span>Insulated</span></div>
+              <button class="btn btn-small add-to-cart" data-name="HydroSport Flask" data-price="28">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">About the Brand</span>
+          <h2>Where sports performance meets clean, premium presentation.</h2>
+          <p>
+            VDUCLOSSPO is a sports and athletics brand focused on delivering a refined online experience.
+            Our collections combine functional athletic products with a modern visual identity centered on trust, energy, and performance.
+          </p>
+          <p>
+            This website concept is ideal for showcasing sportswear, footwear, training products, and accessories with a premium white and green aesthetic.
+          </p>
+        </div>
+        <div class="about-panel">
+          <div class="panel-card"><strong>Premium Visual Style</strong><span>Elegant white and green branding with modern sports energy.</span></div>
+          <div class="panel-card"><strong>Responsive Store Layout</strong><span>Optimized for desktop, tablet, and mobile browsing.</span></div>
+          <div class="panel-card"><strong>Demo Shopping Features</strong><span>Includes filters, cart interaction, and clean product presentation.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" id="highlights">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Why VDUCLOSSPO</span>
+          <h2>A sports website concept designed to look credible, polished, and commercial.</h2>
+        </div>
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <h3>Strong Brand Feel</h3>
+            <p>Bold sports styling balanced with minimal, elegant design choices.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Product-Focused Experience</h3>
+            <p>Clear product sections, category filtering, and attractive item cards.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Ready for GitHub Pages</h3>
+            <p>Structured for easy upload and fast deployment as a demo company website.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Demo Testimonials</span>
+          <h2>What the brand experience communicates.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote>
+            “This layout feels like a real sports brand store — modern, energetic, and very polished.”
+            <footer>— Demo Client Feedback</footer>
+          </blockquote>
+          <blockquote>
+            “The white and green combination gives the brand a fresh, premium, and trustworthy identity.”
+            <footer>— Demo Brand Review</footer>
+          </blockquote>
+          <blockquote>
+            “Excellent product structure, easy to browse, and visually clean across mobile and desktop.”
+            <footer>— Demo User Comment</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Contact Us</span>
+          <h2>Start building a stronger sports brand presence.</h2>
+          <p>
+            This demo contact section can be adapted later with a real business email, WhatsApp link,
+            customer support flow, or ecommerce tools.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hello@vduclosspo.com</li>
+            <li><strong>Support:</strong> Monday – Saturday, 8:00 AM – 6:00 PM</li>
+            <li><strong>Website:</strong> vduclosspo.github.io</li>
+          </ul>
+        </div>
+        <form class="contact-form">
+          <label>
+            Full Name
+            <input type="text" placeholder="Enter your name" />
+          </label>
+          <label>
+            Email Address
+            <input type="email" placeholder="Enter your email" />
+          </label>
+          <label>
+            Message
+            <textarea rows="5" placeholder="Tell us how we can help"></textarea>
+          </label>
+          <button type="button" class="btn btn-primary">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-logo">VDUCLOSSPO</div>
+        <p>Sports & Athletics • White & Green Premium Demo Website</p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Shopping Cart</h3>
+      <button id="closeCart" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button class="btn btn-primary full">Demo Checkout</button>
+      <p class="cart-note">This cart is for presentation purposes only.</p>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
